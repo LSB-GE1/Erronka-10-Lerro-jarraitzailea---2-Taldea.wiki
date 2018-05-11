@@ -13,7 +13,7 @@ Empezaremos con la parte de **IDENTIFICAR**:Empezaremos definiendo el objetivo y
     * Valorar las funcioens extras.
     * Lista de materiales, Caracteristicas de cada elemento.
     * Prototipo: 
-
+ 
             * Sensores.
             * Sistemas de traccion.
             * Estructura mecánica (Se nos da hecha).
@@ -29,3 +29,8 @@ Empezaremos con la parte de **IDENTIFICAR**:Empezaremos definiendo el objetivo y
    * Toda la Información del proyecto almacenado.
    * Mostrar apuntes.
  
+A continuación seguiremos con el siguiente apartado del método IDEAL que consiste en **DEFINIR**: Aquí sera el lugar donde nos haremos unas preguntas que nos ayudara a entender el proyecto que estamos realizando.
+
+   * ¿Qué es la electrotecnia digital?
+   * ¿Qué es la tabla de la verdad?
+   * ¿Qué tipos de puertas lógicas hay y como es su tabla de la verdad?
